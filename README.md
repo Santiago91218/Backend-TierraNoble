@@ -1,5 +1,7 @@
 #  Bodega Tierra Noble – Backend
 
+**Fecha de desarrollo:** Agosto 2025 - Octubre 2025
+
 Este es el backend del proyecto **Bodega Tierra Noble**, una aplicación eCommerce para una bodega donde los usuarios pueden consultar información sobre productos, pueden registrarse, comprar, gestionar favoritos, entre otras.  
 Incluye un panel de administración completo y control de roles (admin y cliente) con Spring Security.
 
